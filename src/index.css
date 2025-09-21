@@ -59,7 +59,11 @@ html, body, #root {
   letter-spacing: 0.06em;
   text-shadow: 0 0 10px rgba(0,255,123,0.35);
 }
-
+.timer-stage-display {
+  font-size: clamp(24px, 9vw, 80px);
+  letter-spacing: 0.06em;
+  text-shadow: 0 0 10px rgba(0,255,123,0.35);
+}
 .controls {
   display: flex;
   gap: 12px;

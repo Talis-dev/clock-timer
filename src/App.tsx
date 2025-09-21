@@ -113,7 +113,7 @@ async function keepScreenAwake() {
 
       {/* Cronômetro crescente */}
       <section className="timer stage" aria-label="Cronômetro crescente">
-        <div className="timer-display">
+        <div className="timer-stage-display">
   {formatHM(elapsed)}
           <span className="small-seconds"
            style={{
@@ -141,7 +141,7 @@ async function keepScreenAwake() {
            manter a tela ativa
         </button>
         
-        <span className="fullscreen-tip">Dica: deixe o tablet na horizontal e desative o bloqueio de tela.</span>
+        <span className="fullscreen-tip">Dica: deixe seu dispositivo na horizontal.</span>
       </section>
     </div>
   )
